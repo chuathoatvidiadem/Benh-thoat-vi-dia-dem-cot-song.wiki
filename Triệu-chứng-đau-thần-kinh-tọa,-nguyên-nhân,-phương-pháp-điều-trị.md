@@ -18,8 +18,8 @@ Hình ảnh người phụ nữ mang thai ôm lưng.
 ## Những nguyên nhân gây đau thần kinh tọa
 Dưới đây là những nguyên nhân phổ biến có thể gây đau thần kinh tọa
 ### Nguyên nhân: Thoát vị đĩa đệm
-Cắt hình ảnh của một đĩa bị trượt.
-[https://github.com/chuathoatvidiadem/Benh-thoat-vi-dia-dem-cot-song/wiki/T%E1%BB%95ng-quan-v%E1%BB%81-b%E1%BB%87nh-tho%C3%A1t-v%E1%BB%8B-%C4%91%C4%A9a-%C4%91%E1%BB%87m-c%E1%BB%99t-s%E1%BB%91ng-v%C3%A0-c%C3%A1ch-%C4%91i%E1%BB%81u-tr%E1%BB%8B](Thoát vị đĩa đệm) là một nguyên nhân phổ biến của đau thần kinh tọa. Các đệm đĩa giữa các đốt sống cột sống yếu đi và dễ bị tổn thương hơn khi chúng ta già đi. Đĩa bị suy yếu có thể thoát vị trung tâm giống như gel của nó để gây áp lực trực tiếp lên các dây thần kinh trong ống sống tạo thành dây thần kinh tọa.
+![thoát vị đĩa đệm](https://images.medicinenet.com/images/slideshow/sciatica-s5-photo-of-slipped-disc.jpg)
+[Thoát vị đĩa đệm](https://github.com/chuathoatvidiadem/Benh-thoat-vi-dia-dem-cot-song/wiki/T%E1%BB%95ng-quan-v%E1%BB%81-b%E1%BB%87nh-tho%C3%A1t-v%E1%BB%8B-%C4%91%C4%A9a-%C4%91%E1%BB%87m-c%E1%BB%99t-s%E1%BB%91ng-v%C3%A0-c%C3%A1ch-%C4%91i%E1%BB%81u-tr%E1%BB%8B) là một nguyên nhân phổ biến của đau thần kinh tọa. Các đệm đĩa giữa các đốt sống cột sống yếu đi và dễ bị tổn thương hơn khi chúng ta già đi. Đĩa bị suy yếu có thể thoát vị trung tâm giống như gel của nó để gây áp lực trực tiếp lên các dây thần kinh trong ống sống tạo thành dây thần kinh tọa.
 
 ### Nguyên nhân: Hẹp cột sống
 Chụp CT cột sống cho thấy hẹp cột sống.
