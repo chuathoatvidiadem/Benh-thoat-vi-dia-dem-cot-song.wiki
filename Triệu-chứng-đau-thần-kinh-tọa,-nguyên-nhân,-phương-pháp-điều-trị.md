@@ -19,6 +19,7 @@ Hình ảnh người phụ nữ mang thai ôm lưng.
 Dưới đây là những nguyên nhân phổ biến có thể gây đau thần kinh tọa
 ### Nguyên nhân: Thoát vị đĩa đệm
 ![thoát vị đĩa đệm](https://images.medicinenet.com/images/slideshow/sciatica-s5-photo-of-slipped-disc.jpg)
+
 [Thoát vị đĩa đệm](https://github.com/chuathoatvidiadem/Benh-thoat-vi-dia-dem-cot-song/wiki/T%E1%BB%95ng-quan-v%E1%BB%81-b%E1%BB%87nh-tho%C3%A1t-v%E1%BB%8B-%C4%91%C4%A9a-%C4%91%E1%BB%87m-c%E1%BB%99t-s%E1%BB%91ng-v%C3%A0-c%C3%A1ch-%C4%91i%E1%BB%81u-tr%E1%BB%8B) là một nguyên nhân phổ biến của đau thần kinh tọa. Các đệm đĩa giữa các đốt sống cột sống yếu đi và dễ bị tổn thương hơn khi chúng ta già đi. Đĩa bị suy yếu có thể thoát vị trung tâm giống như gel của nó để gây áp lực trực tiếp lên các dây thần kinh trong ống sống tạo thành dây thần kinh tọa.
 
 ### Nguyên nhân: Hẹp cột sống
@@ -73,3 +74,5 @@ Các liệu pháp điều trị phụ trợ, chẳng hạn như xoa bóp, yoga, 
 
 ### Ngăn ngừa đau thần kinh tọa
 Đau thần kinh tọa có thể tái phát. Để giảm thiểu khả năng tái phát, mọi người nên tập thể dục thường xuyên, duy trì tư thế thích hợp và bảo vệ lưng bằng cách uốn cong ở đầu gối để nâng vật nặng hơn.
+
+Tìm hiểu thêm: [Bệnh thoái hóa đĩa đệm và đau thần kinh tọa](https://github.com/chuathoatvidiadem/Benh-thoat-vi-dia-dem-cot-song/wiki/B%E1%BB%87nh-tho%C3%A1i-h%C3%B3a-%C4%91%C4%A9a-%C4%91%E1%BB%87m-v%C3%A0-%C4%91au-th%E1%BA%A7n-kinh-t%E1%BB%8Da)
