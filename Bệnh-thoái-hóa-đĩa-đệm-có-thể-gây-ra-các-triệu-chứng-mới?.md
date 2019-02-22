@@ -1,0 +1,18 @@
+Tôi bị bệnh thoái hóa đĩa đệm. Khoảng một tháng trước, tôi bắt đầu bị đau ngực liên tục khủng khiếp, tệ đến mức tôi không thể hít thở sâu và hầu như không thể thở hổn hển. Cơn đau kéo dài khoảng một giờ, nhưng luôn có cơn đau còn sót lại, co thắt cơ bắp và cảm giác gần như không ổn định giữa cột sống. Sau lần thứ ba hoặc thứ tư xảy ra, tôi trở nên cực kỳ buồn nôn và bị đau bụng trên. Bây giờ tôi đang cảm thấy đau giữa ngực mỗi ngày, điều đó có thể chịu đựng được, và tôi bị buồn nôn và đau bụng trên. Tất cả điều này có thể liên quan đến bệnh đĩa đệm?
+
+![Bệnh thoái hóa đĩa đệm có thể gây ra các triệu chứng mới?](https://images.agoramedia.com/everydayhealth/gcms/expert_rodanthi_kitridou_sq.jpg?width=200)
+
+- Jeanne, New York
+
+Bệnh thoái hóa đĩa đệm phổ biến nhất ở cột sống thắt lưng, ít gặp ở cột sống cổ và cực kỳ hiếm gặp ở cột sống ngực. Mỗi đĩa đệm cột sống nối với hai đốt sống và là một cấu trúc gần như hình bầu dục được làm từ nguyên bào sợi, một dạng sụn rất chắc và khỏe. Trung tâm của đĩa là một chất giống như gel gọi là nhân hạt. Tương đối sớm trong cuộc sống của con người, khoảng 25 tuổi, đĩa đệm bắt đầu xấu đi (lão hóa) và phát triển các vết nứt ("vết nứt" là thuật ngữ y học).
+
+Nếu áp suất bên trong đĩa tăng lên, vì khi một người nâng vật nặng, thì hạt nhân có thể "trượt qua vết nứt" hoặc [thoát vị đĩa đệm](https://laodong.vn/suc-khoe/thoat-vi-dia-dem-bac-si-chi-cach-dieu-tri-ngan-chan-nguy-co-bai-liet-649864.ldo). Nếu hạt nhân bị thoát vị ép vào dây chằng cột sống, nó sẽ gây ra đau lưng hoặc cổ . Ở cột sống thắt lưng, nếu ấn vào rễ thần kinh, nó có thể gây đau và phàn nàn và phản ứng thần kinh: giảm hoặc mất cảm giác (gây mê, gây mê) và yếu cơ ở chân bên bị ảnh hưởng. Các phản xạ có thể bị giảm khi kiểm tra bởi bác sĩ. Vị trí chính xác của các triệu chứng phụ thuộc vào mức độ thoát vị.
+
+Nếu một nhân đĩa đệm thoát vị ở cột sống cổ, tủy sống có thể bị nén, gây ra các triệu chứng được liệt kê ở trên, mặc dù ở cánh tay; các phong trào không tự nguyện; co thắt; hoặc thậm chí tê liệt tứ chi (liệt tứ chi hoặc liệt), tùy thuộc vào mức độ và mức độ nén. Thoát vị đĩa đệm ở cột sống cổ là nguy hiểm và tạo thành một cấp cứu y tế / phẫu thuật thần kinh.
+
+Cơn đau ngực mà bạn đang mô tả, không cho phép bạn hít thở, gợi ý đau màng phổi, do kích thích các đầu dây thần kinh trong màng phổi, màng lót phổi và bên trong ngực (khoang ngực). Buồn nôn và đau bụng không thể được giải thích bằng bệnh đĩa đệm. Những triệu chứng này cho thấy một nguồn gốc bụng, có thể từ dạ dày hoặc túi mật. Đau túi mật , được cảm thấy ở phía bên phải dưới xương sườn, thường tỏa ra vai phải.
+
+Một vấn đề tương đối hiếm gặp gọi là viêm tủy ngang có thể xảy ra do chấn thương nghiêm trọng hoặc do gián đoạn cung cấp máu đến tủy sống (như trong viêm mạch máu hoặc lupus). Viêm tủy ngang, khi cấp tính, có thể gây buồn nôn và nôn nhưng luôn đi kèm với yếu chân, đến mức tê liệt, cũng như tê chân.
+
+Các triệu chứng của bạn xuất hiện khá nghiêm trọng và đòi hỏi sự chú ý ngay lập tức bởi một bác sĩ nội khoa xuất sắc. Bác sĩ nội khoa, sau một lịch sử chi tiết và kiểm tra thể chất hoàn chỉnh, sẽ quyết định các xét nghiệm và quy trình chẩn đoán hình ảnh có thể được yêu cầu. Cô ấy hoặc anh ấy có thể yêu cầu sự trợ giúp chuyên gia của các bác sĩ khác, chẳng hạn như bác sĩ tiêu hóa hoặc bác sĩ phổi.
+Nguồn: https://www.everydayhealth.com/specialists/arthritis/kitridou/qa/degenerative-disc-disease.aspx
